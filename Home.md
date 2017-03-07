@@ -9,7 +9,7 @@ And NxActivity and NxModeler are abstract class for comfortable develop.
 blog url : http://doohyun.tistory.com/38
 
 Secondly, I made <B>Lambda combination</B> util for Android. 
-Android support default method in JAVA8 at API >= 24. So we can use lambda, but we can`t combination default and static method. And I tried to find that in Rx, but I could`t.
+Android support default method in JAVA8 at API >= 24. So we can use lambda, but we can not combination default and static method. And I tried to find that in Rx, but I could not find.
 
 So I published <B>LambdaUtil</B> for combination. We can build lambda.
 
